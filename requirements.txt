@@ -1,0 +1,8 @@
+coqui-tts
+pyttsx3
+gitpython
+customtkinter
+python-vlc
+ffmpeg-python
+openai-whisper
+torch
